@@ -1856,7 +1856,8 @@ function predictions(s) {
     </section>
     <aside class="lab-rail">${labPartner(...note)}${logbook(s)}</aside></div>
     <div class="lab-footer">${icon('bulb',18)}<span>All weights are identical. Count spaces from the center.</span>
-    ${s.history.length ? '<button class="text-link" data-act="evidence">See which rules fit</button>' : ''}</div>`
+    ${s.history.length ? '<button class="text-link" data-act="evidence">See which rules fit</button>' :
+      /^https?:$/.test(globalThis.location?.protocol || '') ? `<a class="text-link" href="demo/" target="_blank" rel="noopener noreferrer">${icon('play',17)} Watch the demo · 1:38</a>` : ''}</div>`
 }
 
 function controls(b, mode = 'lesson') {
@@ -2361,6 +2362,7 @@ function teacherView(cohort) {
 function hostedDownloads() {
   if (!/^https?:$/.test(location.protocol)) return ''
   return `<div class="download-links no-print">
+    <a href="demo/" target="_blank" rel="noopener noreferrer">${icon('play',18)} Watch the demo · 1:38</a>
     <a href="index.html" download="Proof-by-Tilt.html">${icon('save',19)} Save offline lesson</a>
     <a href="output/pdf/Proof-by-Tilt-Classroom.pdf" target="_blank" rel="noopener noreferrer">${icon('print',19)} Classroom packet · 4 pages</a>
     <a href="https://github.com/SJ-Hariharan/proof-by-tilt/tree/main/research" target="_blank" rel="noopener noreferrer">${icon('external',17)} Check the evidence</a>

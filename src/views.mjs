@@ -148,7 +148,8 @@ function predictions(s) {
     </section>
     <aside class="lab-rail">${labPartner(...note)}${logbook(s)}</aside></div>
     <div class="lab-footer">${icon('bulb',18)}<span>All weights are identical. Count spaces from the center.</span>
-    ${s.history.length ? '<button class="text-link" data-act="evidence">See which rules fit</button>' : ''}</div>`
+    ${s.history.length ? '<button class="text-link" data-act="evidence">See which rules fit</button>' :
+      /^https?:$/.test(globalThis.location?.protocol || '') ? `<a class="text-link" href="demo/" target="_blank" rel="noopener noreferrer">${icon('play',17)} Watch the demo · 1:38</a>` : ''}</div>`
 }
 
 export function controls(b, mode = 'lesson') {

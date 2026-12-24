@@ -11,6 +11,9 @@ tmp/
 handsoff.md
 submission/*
 !submission/cover.png
+!submission/Proof-by-Tilt-demo.mp4
+!submission/Proof-by-Tilt-demo.srt
+!submission/video-cover.jpg
 !submission/gallery/
 output/*
 !output/pdf/

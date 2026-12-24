@@ -2,7 +2,7 @@
 
 **Pip gets 573 out of 625 balances right. Can you prove its rule is wrong?**
 
-[Play the lesson](https://sj-hariharan.github.io/proof-by-tilt/) · [Try a single challenge](https://sj-hariharan.github.io/proof-by-tilt/#beam-4123) · [For teachers](https://sj-hariharan.github.io/proof-by-tilt/#teachers) · [Classroom packet](output/pdf/Proof-by-Tilt-Classroom.pdf) · [Evidence and limitations](research/README.md)
+[Play the lesson](https://sj-hariharan.github.io/proof-by-tilt/) · [Watch the 98-second demo](https://sj-hariharan.github.io/proof-by-tilt/demo/) · [Try a single challenge](https://sj-hariharan.github.io/proof-by-tilt/#beam-4123) · [For teachers](https://sj-hariharan.github.io/proof-by-tilt/#teachers) · [Classroom packet](output/pdf/Proof-by-Tilt-Classroom.pdf) · [Evidence and limitations](research/README.md)
 
 [![The first prediction in Proof by Tilt. Three weights face two at equal distances. Pip asks the learner to prove a shortcut wrong.](submission/gallery/01-predict.png)](https://sj-hariharan.github.io/proof-by-tilt/)
 
@@ -68,6 +68,7 @@ npm ci                   # Development tools for browser checks only
 npx playwright install chromium
 npm run test:browser
 npm run test:hosted      # Starts a temporary local server and disconnects mid-lesson
+npm run test:demo        # Verifies the player, chapters, captions and downloads
 npm run print            # A4 and Letter previews in tmp/pdfs
 npm run gallery          # Recreate the cover and seven screenshots
 npm run package          # Static site and source ZIPs in dist, requires zip
@@ -77,4 +78,4 @@ The interactive model is in [engine.mjs](src/engine.mjs). [lesson.mjs](src/lesso
 
 ## Credits
 
-Created for [ConstructEd 2026](https://constructed-2026.devpost.com/). OpenAI Codex provided substantial assistance with research, design, implementation, illustrations, tests and writing. At runtime Pip uses transparent rules and arithmetic. The illustrations are original SVG. [DM Sans](src/fonts/dm-sans-OFL.txt) and [Bricolage Grotesque](src/fonts/bricolage-grotesque-OFL.txt) are bundled under the SIL Open Font License. See [data sources and attribution](research/README.md#sources-and-attribution).
+Created for [ConstructEd 2026](https://constructed-2026.devpost.com/). OpenAI Codex provided substantial assistance with research, design, implementation, illustrations, tests and writing. The [video](https://sj-hariharan.github.io/proof-by-tilt/demo/) uses a scripted capture of the working lesson with AI narration from Sound. The demo, English captions and descriptive transcript are separate from the offline lesson. At runtime Pip uses transparent rules and arithmetic. The illustrations are original SVG. [DM Sans](src/fonts/dm-sans-OFL.txt) and [Bricolage Grotesque](src/fonts/bricolage-grotesque-OFL.txt) are bundled under the SIL Open Font License. See [data sources and attribution](research/README.md#sources-and-attribution).

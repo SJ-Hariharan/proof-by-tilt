@@ -12,6 +12,7 @@
     "check": "node scripts/build.mjs --check && npm test",
     "test:browser": "node tests/browser.cjs",
     "test:hosted": "node tests/hosted.cjs",
+    "test:demo": "node tests/demo.cjs",
     "gallery": "node scripts/gallery.cjs",
     "print": "node scripts/print.cjs",
     "benchmark": "node research/benchmark.mjs",

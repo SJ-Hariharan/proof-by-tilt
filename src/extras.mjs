@@ -118,6 +118,7 @@ export function teacherView(cohort) {
 function hostedDownloads() {
   if (!/^https?:$/.test(location.protocol)) return ''
   return `<div class="download-links no-print">
+    <a href="demo/" target="_blank" rel="noopener noreferrer">${icon('play',18)} Watch the demo · 1:38</a>
     <a href="index.html" download="Proof-by-Tilt.html">${icon('save',19)} Save offline lesson</a>
     <a href="output/pdf/Proof-by-Tilt-Classroom.pdf" target="_blank" rel="noopener noreferrer">${icon('print',19)} Classroom packet · 4 pages</a>
     <a href="https://github.com/SJ-Hariharan/proof-by-tilt/tree/main/research" target="_blank" rel="noopener noreferrer">${icon('external',17)} Check the evidence</a>

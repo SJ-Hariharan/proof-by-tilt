@@ -7,7 +7,11 @@ import { createHash } from 'node:crypto'
 import { build } from './build.mjs'
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..')
-export const siteFiles=['.nojekyll','index.html','output/pdf/Proof-by-Tilt-Classroom.pdf','submission/cover.png']
+export const siteFiles=[
+  '.nojekyll','index.html','output/pdf/Proof-by-Tilt-Classroom.pdf','submission/cover.png',
+  'demo/index.html','demo/captions.vtt','submission/Proof-by-Tilt-demo.mp4',
+  'submission/Proof-by-Tilt-demo.srt','submission/video-cover.jpg'
+]
 export const gallery=['01-predict','02-break-a-rule','03-counterexample','04-test-every-setup','05-crane','06-exit-ticket','07-teachers']
   .map(name=>'submission/gallery/'+name+'.png')
 export const sourceFiles=[
@@ -16,7 +20,7 @@ export const sourceFiles=[
   'src/style.css','src/shell.html',
   ...['bricolage-grotesque','dm-sans'].flatMap(n=>['src/fonts/'+n+'.woff2','src/fonts/'+n+'-OFL.txt']),
   ...['build.mjs','serve.mjs','print.cjs','gallery.cjs','pack.mjs'].map(f=>'scripts/'+f),
-  ...['browser.cjs','hosted.cjs','lesson.test.mjs','engine.test.mjs'].map(f=>'tests/'+f),
+  ...['browser.cjs','hosted.cjs','demo.cjs','lesson.test.mjs','engine.test.mjs'].map(f=>'tests/'+f),
   ...['README.md','audit.R','check-uci.mjs','benchmark.mjs','benchmark.json','counts.csv'].map(f=>'research/'+f)
 ]
 export function archive(name,paths) {

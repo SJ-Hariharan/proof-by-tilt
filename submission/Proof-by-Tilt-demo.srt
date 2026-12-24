@@ -1,0 +1,151 @@
+1
+00:00:00,150 --> 00:00:01,150
+Meet Pip.
+
+2
+00:00:01,210 --> 00:00:03,820
+This little robot scores 92%.
+
+3
+00:00:03,870 --> 00:00:05,850
+But its rule is wrong.
+
+4
+00:00:05,960 --> 00:00:07,450
+Can you prove it?
+
+5
+00:00:07,660 --> 00:00:11,440
+In a real study, 395 people
+
+6
+00:00:11,440 --> 00:00:14,440
+aced all five equal-distance problems.
+
+7
+00:00:14,530 --> 00:00:17,040
+191 of them missed every problem
+
+8
+00:00:17,040 --> 00:00:20,190
+where the lighter side won.
+
+9
+00:00:20,690 --> 00:00:24,950
+In Proof by Tilt, I predict
+the left side will tip.
+
+10
+00:00:25,020 --> 00:00:26,130
+It does.
+
+11
+00:00:26,140 --> 00:00:28,700
+But five different rules got that right.
+
+12
+00:00:28,780 --> 00:00:32,600
+So the app looks for a question
+where those rules disagree.
+
+13
+00:00:32,820 --> 00:00:34,700
+I move the orange stack.
+
+14
+00:00:34,750 --> 00:00:37,030
+Now the beam balances.
+
+15
+00:00:37,460 --> 00:00:41,400
+After four predictions,
+I get to write the test.
+
+16
+00:00:41,890 --> 00:00:44,550
+Pip adds weight and distance.
+
+17
+00:00:44,760 --> 00:00:48,100
+I slide the four orange weights
+to position one.
+
+18
+00:00:48,230 --> 00:00:49,670
+Four plus one.
+
+19
+00:00:49,730 --> 00:00:51,260
+Two plus three.
+
+20
+00:00:51,400 --> 00:00:53,080
+Pip predicts a tie.
+
+21
+00:00:53,240 --> 00:00:55,970
+I say the right side tips.
+
+22
+00:00:56,340 --> 00:00:57,630
+There it goes.
+
+23
+00:00:57,740 --> 00:00:59,350
+Look at the squares.
+
+24
+00:00:59,460 --> 00:01:03,510
+Four rows of one
+give orange four squares.
+
+25
+00:01:03,550 --> 00:01:05,980
+Two rows of three give blue six.
+
+26
+00:01:06,040 --> 00:01:08,650
+More squares mean more turning effect.
+
+27
+00:01:08,800 --> 00:01:11,020
+I teach Pip to multiply.
+
+28
+00:01:11,130 --> 00:01:14,880
+Now every single beam passes the test.
+
+29
+00:01:15,240 --> 00:01:19,430
+Can I use the same idea
+to balance a crane?
+
+30
+00:01:19,570 --> 00:01:23,610
+What happens when I move
+the blue load halfway in?
+
+31
+00:01:23,780 --> 00:01:25,990
+My teacher can see my example,
+
+32
+00:01:26,080 --> 00:01:27,630
+the hints I used,
+
+33
+00:01:27,660 --> 00:01:29,430
+and my first attempts.
+
+34
+00:01:29,550 --> 00:01:32,800
+The whole lesson works offline
+in one file.
+
+35
+00:01:32,980 --> 00:01:34,380
+Now it’s your turn.
+
+36
+00:01:34,480 --> 00:01:36,500
+Can you break Pip’s rule?
