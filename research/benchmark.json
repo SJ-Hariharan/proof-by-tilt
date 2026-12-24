@@ -1,0 +1,102 @@
+{
+  "setups": 625,
+  "sequences": 81,
+  "ambiguous": 0,
+  "ruleResults": [
+    {
+      "id": "count",
+      "passed": 413,
+      "randomPerfect": 0.189727336,
+      "randomUnique": 0.503041934,
+      "routedScore": 1,
+      "routedUnique": true,
+      "route": [
+        "3323/left",
+        "3223/left",
+        "2223/level",
+        "2221/level"
+      ],
+      "noise": {
+        "exactOwn": 0.6561,
+        "exactOther": 0.0367875,
+        "noExact": 0.3071125
+      }
+    },
+    {
+      "id": "heavy",
+      "passed": 513,
+      "randomPerfect": 0.45293446,
+      "randomUnique": 0.23055053,
+      "routedScore": 2,
+      "routedUnique": true,
+      "route": [
+        "3323/left",
+        "3223/left",
+        "2223/right",
+        "2214/left"
+      ],
+      "noise": {
+        "exactOwn": 0.6561,
+        "exactOther": 0.0023625,
+        "noExact": 0.3415375
+      }
+    },
+    {
+      "id": "reach",
+      "passed": 513,
+      "randomPerfect": 0.45293446,
+      "randomUnique": 0.528324261,
+      "routedScore": 1,
+      "routedUnique": true,
+      "route": [
+        "3323/left",
+        "3223/right",
+        "3113/right",
+        "2112/right"
+      ],
+      "noise": {
+        "exactOwn": 0.6561,
+        "exactOther": 0.004275,
+        "noExact": 0.339625
+      }
+    },
+    {
+      "id": "add",
+      "passed": 573,
+      "randomPerfect": 0.705860007,
+      "randomUnique": 0.256657435,
+      "routedScore": 2,
+      "routedUnique": true,
+      "route": [
+        "3323/left",
+        "3223/level",
+        "3122/level",
+        "4123/level"
+      ],
+      "noise": {
+        "exactOwn": 0.6561,
+        "exactOther": 0.004275,
+        "noExact": 0.339625
+      }
+    },
+    {
+      "id": "turn",
+      "passed": 625,
+      "randomPerfect": 1,
+      "randomUnique": 0.135718874,
+      "routedScore": 4,
+      "routedUnique": true,
+      "route": [
+        "3323/left",
+        "3223/level",
+        "3122/right",
+        "4122/level"
+      ],
+      "noise": {
+        "exactOwn": 0.6561,
+        "exactOther": 0.004275,
+        "noExact": 0.339625
+      }
+    }
+  ]
+}

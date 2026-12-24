@@ -1,0 +1,26 @@
+{
+  "name": "proof-by-tilt",
+  "version": "1.0.0",
+  "description": "A hands-on lesson about finding the wrong rule behind a right answer.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/build.mjs --check && npm test",
+    "test:browser": "node tests/browser.cjs",
+    "test:hosted": "node tests/hosted.cjs",
+    "gallery": "node scripts/gallery.cjs",
+    "print": "node scripts/print.cjs",
+    "benchmark": "node research/benchmark.mjs",
+    "audit:data": "Rscript --vanilla research/audit.R",
+    "audit:physics": "node research/check-uci.mjs",
+    "package": "node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}
